@@ -111,7 +111,7 @@ public class Main {
 
         // Clear Button ActionListener
         singleStudySessionOperationPanel.getClearButton().addActionListener(e -> {
-            clearStudySessions();
+            studySessionListData.clearStudySessions();
             recordedStudySessionListTablePanel.updateRecordedStudySessionListTablePanel(studySessionListData.getAllStudySessions());
         });
 

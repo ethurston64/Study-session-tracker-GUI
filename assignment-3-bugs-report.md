@@ -67,6 +67,23 @@ double duration = singleStudySessionAdditionPanel.getDuration();
 
 ```
 
+### Bug 4
+* bug type:
+```
+Method clearStudySessions not called properly in Main
+```
+* original code containing the bug:
+```
+singleStudySessionOperationPanel.getClearButton().addActionListener(e -> {
+            clearStudySessions();
+```
+* fix:
+```
+ singleStudySessionOperationPanel.getClearButton().addActionListener(e -> {
+            studySessionListData.clearStudySessions();
+```
+
+
 
 
 
