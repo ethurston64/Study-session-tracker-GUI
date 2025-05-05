@@ -97,6 +97,20 @@ frame.setVisible(false);
  frame.setVisible(true);
 ```
 
+### Bug 6
+* bug type:
+```
+The array of months starts at 0 but the program was expecting the months to be 1-12 
+```
+* original code containing the bug:
+```
+int month = monthComboBox.getSelectedIndex();
+```
+* fix:
+```
+int month = monthComboBox.getSelectedIndex() + 1;
+```
+
 
 
 

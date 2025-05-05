@@ -70,7 +70,7 @@ public class SingleStudySessionAdditionPanel extends JPanel {
         // Construct and return a LocalDate object from the date components
         // with dayComboBox, monthComboBox, yearComboBox
         Integer day = (Integer) dayComboBox.getSelectedItem();
-        int month = monthComboBox.getSelectedIndex();
+        int month = monthComboBox.getSelectedIndex() + 1;
         Integer year = (Integer) yearComboBox.getSelectedItem();
 
         if (day == null || year == null) {
