@@ -13,7 +13,7 @@ public class StudySessionListData {
 
     public StudySessionListData() {
         // initially no study session
-        studySessions = new ArrayList<>;
+        studySessions = new ArrayList<>();
     }
 
     // add a study session to the existing list of study sessions
