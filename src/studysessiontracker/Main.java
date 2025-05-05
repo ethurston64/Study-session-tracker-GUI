@@ -58,8 +58,8 @@ public class Main {
 
         // Listener for clicking save button
         singleStudySessionOperationPanel.getSaveButton().addActionListener(e ->  {
-                Duration duration = singleStudySessionAdditionPanel.getDuration();
-                if (duration >= 0) {
+                double duration = singleStudySessionAdditionPanel.getDuration();
+                if (duration <= 0) {
                     // show error message
                     JOptionPane.showMessageDialog(singleStudySessionAdditionPanel, "Duration must be greater than zero.", "Invalid Duration", JOptionPane.ERROR_MESSAGE);
                 } else {

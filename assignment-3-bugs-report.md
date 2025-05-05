@@ -49,6 +49,25 @@ public class RecordedStudySessionListTableFilterPanel extends JPanel {
 ```
 
 
+### Bug 3
+* bug type:
+```
+The variable duration in Main should have been a double and not an instance of the Duration class
+```
+* original code containing the bug:
+```
+Duration duration = singleStudySessionAdditionPanel.getDuration();
+                if (duration >= 0) {
+```
+* fix:
+```
+double duration = singleStudySessionAdditionPanel.getDuration();
+                if (duration <= 0) {
+
+
+```
+
+
 
 
 
