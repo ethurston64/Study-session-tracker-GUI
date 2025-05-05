@@ -13,8 +13,8 @@ public class RecordedStudySessionListTableFilterPanel extends JPanel {
 
     public RecordedStudySessionListTableFilterPanel(StudySessionListData studySessionListData, RecordedStudySessionListTablePanel recordedStudySessionListTablePanel) {
         
-        private JComboBox<Subject> filterComboBox;
-        private JButton filterButton;
+        JComboBox<Subject> filterComboBox;
+        JButton filterButton;
 
         this.studySessionListData = studySessionListData;
         this.recordedStudySessionListTablePanel = recordedStudySessionListTablePanel;

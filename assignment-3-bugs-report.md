@@ -6,15 +6,15 @@
 ### Bug 1
 * bug type:
 ```
-describe the error type in a few words
+Arraylist declaration missing brackets
 ```
 * original code containing the bug:
 ```
-please only extract the miminum orginal code that contains the bug
+studySessions = new ArrayList<>;
 ```
 * fix:
 ```
-please povide the mininum new code that shows the fix
+studySessions = new ArrayList<>();
 ```
 
 ### Bug 2 
