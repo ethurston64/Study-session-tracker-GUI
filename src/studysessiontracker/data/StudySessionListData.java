@@ -48,7 +48,7 @@ public class StudySessionListData {
     // get the study sessions based on subject for subject filter panel
     public List<StudySession> getStudySessionsBySubject(Subject subject) {
         return studySessions.stream()
-                .filter(studySession -> studySession.studyType().toString().equals(subject.toString()))
+                .filter(studySession -> studySession.subject() == subject)
                 .collect(Collectors.toList());
     }
 

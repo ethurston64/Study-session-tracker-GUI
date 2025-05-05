@@ -89,7 +89,7 @@ public class Main {
                 if (saved) {
                     StudySession editedSingleStudySession = editSingleRecordedStudySessionDialog.getEditedSingleStudySession();
                     if (editedSingleStudySession != null) {
-                        studySessionListData.replaceStudySession(selectedRow, selectedSingleStudySession);
+                        studySessionListData.replaceStudySession(selectedRow, editedSingleStudySession);
                         recordedStudySessionListTablePanel.updateRecordedStudySessionListTablePanel(studySessionListData.getAllStudySessions());
                     } else {}
 

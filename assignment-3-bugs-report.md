@@ -111,6 +111,33 @@ int month = monthComboBox.getSelectedIndex();
 int month = monthComboBox.getSelectedIndex() + 1;
 ```
 
+### Bug 7
+* bug type:
+```
+Edit is not functional due to a line of code in Main where it was trying to replace the session with the same session
+```
+* original code containing the bug:
+```
+studySessionListData.replaceStudySession(selectedRow, selectedSingleStudySession);
+```
+* fix:
+```
+studySessionListData.replaceStudySession(selectedRow, editedSingleStudySession);
+```
+
+### Bug 8
+* bug type:
+```
+The subject filter was not working because the getStudySessionsBySubject method was trying to filter the type rather than the subject
+```
+* original code containing the bug:
+```
+.filter(studySession -> studySession.studyType().toString().equals(subject.toString()))
+```
+* fix:
+```
+.filter(studySession -> studySession.subject() == subject)
+```
 
 
 
