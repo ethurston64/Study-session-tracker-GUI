@@ -20,23 +20,32 @@ studySessions = new ArrayList<>();
 ### Bug 2 
 * bug type:
 ```
-missing the args in the method static void main
+Variables filterComboBox and filterButton defined out of the scope of the methods in RecordedStudySessionListTableFilterPanel
 ```
 * original code containing the bug:
 ```
-public class HelloWorld {
-    public static void main(String[]) {
-        System.out.println("Hello, world!");
-    }
-}
+public class RecordedStudySessionListTableFilterPanel extends JPanel {
+    private StudySessionListData studySessionListData;
+    private RecordedStudySessionListTablePanel recordedStudySessionListTablePanel;
+
+
+    public RecordedStudySessionListTableFilterPanel(StudySessionListData studySessionListData, RecordedStudySessionListTablePanel recordedStudySessionListTablePanel) {
+
+        JComboBox<Subject> filterComboBox;
+        private JButton filterButton;
 ```
 * fix:
 ```
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, world!");
-    }
-}
+public class RecordedStudySessionListTableFilterPanel extends JPanel {
+    private StudySessionListData studySessionListData;
+    private RecordedStudySessionListTablePanel recordedStudySessionListTablePanel;
+    private JComboBox<Subject> filterComboBox;
+    private JButton filterButton;
+
+
+    public RecordedStudySessionListTableFilterPanel(StudySessionListData studySessionListData, RecordedStudySessionListTablePanel recordedStudySessionListTablePanel) {
+
+
 ```
 
 

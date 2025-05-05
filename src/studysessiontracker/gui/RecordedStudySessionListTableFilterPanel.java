@@ -9,12 +9,12 @@ import java.awt.*;
 public class RecordedStudySessionListTableFilterPanel extends JPanel {
     private StudySessionListData studySessionListData;
     private RecordedStudySessionListTablePanel recordedStudySessionListTablePanel;
+    private JComboBox<Subject> filterComboBox;
+    private JButton filterButton;
 
 
     public RecordedStudySessionListTableFilterPanel(StudySessionListData studySessionListData, RecordedStudySessionListTablePanel recordedStudySessionListTablePanel) {
-        
-        JComboBox<Subject> filterComboBox;
-        JButton filterButton;
+
 
         this.studySessionListData = studySessionListData;
         this.recordedStudySessionListTablePanel = recordedStudySessionListTablePanel;
