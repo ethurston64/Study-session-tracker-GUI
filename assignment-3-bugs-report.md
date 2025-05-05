@@ -83,6 +83,19 @@ singleStudySessionOperationPanel.getClearButton().addActionListener(e -> {
             studySessionListData.clearStudySessions();
 ```
 
+### Bug 5
+* bug type:
+```
+Frame was set to not be visible 
+```
+* original code containing the bug:
+```
+frame.setVisible(false);
+```
+* fix:
+```
+ frame.setVisible(true);
+```
 
 
 

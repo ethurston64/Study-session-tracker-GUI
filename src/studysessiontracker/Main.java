@@ -51,7 +51,7 @@ public class Main {
 
         frame.pack();
         frame.setLocationRelativeTo(null); // Center the window
-        frame.setVisible(false);
+        frame.setVisible(true);
 
 
 
