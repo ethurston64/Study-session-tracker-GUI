@@ -5,7 +5,7 @@ import java.util.List;
 
 
 public class RecordedStudySessionListTable extends AbstractTableModel {
-    private final String[] columnNames = {"Duration", "Subject", "Study Type", "Date"};
+    private final String[] columnNames = {"Duration", "Study Type", "Subject", "Date"};
     private List<StudySession> studySessions;
 
     public RecordedStudySessionListTable(List<StudySession> studySessions) {

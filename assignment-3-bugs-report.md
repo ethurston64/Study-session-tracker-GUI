@@ -139,7 +139,19 @@ The subject filter was not working because the getStudySessionsBySubject method 
 .filter(studySession -> studySession.subject() == subject)
 ```
 
-
+### Bug 9
+* bug type:
+```
+The headers for the columns study type and subject were the wrong way round 
+```
+* original code containing the bug:
+```
+private final String[] columnNames = {"Duration", "Subject", "Study Type", "Date"};
+```
+* fix:
+```
+private final String[] columnNames = {"Duration", "Study Type", "Subject", "Date"};
+```
 
 
 
