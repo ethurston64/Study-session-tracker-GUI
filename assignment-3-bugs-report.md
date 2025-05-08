@@ -56,15 +56,12 @@ The variable duration in Main should have been a double and not an instance of t
 ```
 * original code containing the bug:
 ```
-Duration duration = singleStudySessionAdditionPanel.getDuration();
-                if (duration >= 0) {
+Duration duration = singleStudySessionAdditionPanel.getDuration();            
 ```
 * fix:
 ```
 double duration = singleStudySessionAdditionPanel.getDuration();
-                if (duration <= 0) {
-
-
+               
 ```
 
 ### Bug 4
@@ -151,6 +148,20 @@ private final String[] columnNames = {"Duration", "Subject", "Study Type", "Date
 * fix:
 ```
 private final String[] columnNames = {"Duration", "Study Type", "Subject", "Date"};
+```
+
+### Bug 10
+* bug type:
+```
+ Logic was the wrong way round
+```
+* original code containing the bug:
+```
+if (duration >= 0) {
+```
+* fix:
+```
+if (duration <= 0) {
 ```
 
 
